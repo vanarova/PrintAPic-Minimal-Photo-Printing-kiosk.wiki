@@ -1,4 +1,4 @@
 # Print A Pic
 Affordable wireless mobile photo printing booth for personal/commercial purpose.
 
-![](documentation/12.jpg)
+![](https://github.com/vanarova/PrintAPic-Minimal-Photo-Printing-kiosk/blob/master/Documentation/12.jpg)
