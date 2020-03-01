@@ -1,10 +1,10 @@
 ### Affordable wireless mobile photo printing booth for personal/commercial purpose.
 
 Works on a windows tablet like - [pipo](https://www.pipo-store.com/buy-pipo-tablet.html)
-![](https://www.pipo-store.com/)
+![](https://github.com/vanarova/PrintAPic-Minimal-Photo-Printing-kiosk/blob/master/Documentation/crc.jpg)
 
 ## Data flow diagram -
-![](https://github.com/vanarova/PrintAPic-Minimal-Photo-Printing-kiosk/blob/master/Documentation/crc.jpg)
+![](https://github.com/vanarova/PrintAPic-Minimal-Photo-Printing-kiosk/blob/master/Documentation/arch-1.jpg)
 
 ***
 
