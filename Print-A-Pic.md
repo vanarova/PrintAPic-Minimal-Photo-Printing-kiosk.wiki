@@ -47,14 +47,6 @@ address=/printapic.in/10.3.141.61
 dhcp-host=[your computer's name],10.3.141.61
 
 Note: In above lines, dhcp range is complete range of your intranet IP, see the last 3 numbers are used for range (50-255)
-Note: for redirection all ips write address=/#/10.3.141.61
-Here change laptop name to tablet name.
-HERE 10.3.141.61 is IP address, change it according to your computer..
+Note: for redirection all ips write address=/#/10.3.141.61, here change IP to your PC IP.
 
-Rest steps are in git reference
-
-
-Install and working with bluetooth -
-1. sudo apt-get install blueman
-2. To control bluetooth - 
-	- 
+After performing above steps, Raspberry will route all traffic to your computer, if there is a IIS website hosted on your PC, you will be able to browse website, from any system/device which is connected with router. To test it, just connect your mobile with router and try to browse website.
