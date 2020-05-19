@@ -19,8 +19,8 @@ As shown in above diagram, The starred boxes are part of PrintAPic software cons
 
 1. download pi lite 
 https://www.raspberrypi.org/downloads/raspbian/
-2. Burn with win32DiskImager
-3. make a file named : wpa_supplicant.conf inside boot directory, & oaste below text
+2. Burn image with win32DiskImager to an SD card for Raspberry
+3. make a file named : wpa_supplicant.conf inside boot directory, & paste below text
 
 country=US
 ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
