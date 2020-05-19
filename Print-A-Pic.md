@@ -13,7 +13,7 @@ As shown in above diagram, The starred boxes are part of PrintAPic software cons
 ![](https://github.com/vanarova/PrintAPic-Minimal-Photo-Printing-kiosk/blob/master/Documentation/12.jpg)
 
 
-## Configuring Raspberry PI
+## Configuring Raspberry PI as a router
 
 # Steps to install headless PI zero + raspap + configure
 
