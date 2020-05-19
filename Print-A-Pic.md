@@ -13,3 +13,48 @@ As shown in above diagram, The starred boxes are part of PrintAPic software cons
 ![](https://github.com/vanarova/PrintAPic-Minimal-Photo-Printing-kiosk/blob/master/Documentation/12.jpg)
 
 
+## Configuring Raspberry PI
+
+# Steps to install headless PI zero + raspap + configure
+
+1. download pi lite 
+https://www.raspberrypi.org/downloads/raspbian/
+2. Burn with win32DiskImager
+3. make a file named : wpa_supplicant.conf inside boot directory, & oaste below text
+
+country=US
+ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
+update_config=1
+
+network={
+    ssid="[Your WIFI Name]"
+    psk="[passphrase]"
+}
+
+4. create a file named ssh in same directory.
+5. Open "Wireless network watcher" find ip of raspberry pi. (Wireless network watcher is a free app, can be downloaded for PC)
+6. open putty (putty is a free S/W for PC) and connect to raspberry ip address.
+7. Run: sudo apt-get update
+8. To install raspap (Raspap is a open source application for Raspberry pi), Run : wget -q https://git.io/voEUQ -O /tmp/raspap && bash /tmp/raspap
+9. Now connect raspwebui wifi and open 10.3.141.1 in browser, login: admin/secret, CHange wifi name and password to PrintAPic & 12345678 (Use some name & password here)
+9. open file > etc/dnsmasq.conf by command > sudo nano dnsmasq.conf OR sudo vim dnsmasq.conf
+Paste below lines --
+
+domain-needed
+interface=wlan0
+dhcp-range=10.3.141.50,10.3.141.255,255.255.255.0,12h
+address=/printapic.in/10.3.141.61
+dhcp-host=[your computer's name],10.3.141.61
+
+Note: In above lines, dhcp range is complete range of your intranet IP, see the last 3 numbers are used for range (50-255)
+Note: for redirection all ips write address=/#/10.3.141.61
+Here change laptop name to tablet name.
+HERE 10.3.141.61 is IP address, change it according to your computer..
+
+Rest steps are in git reference
+
+
+Install and working with bluetooth -
+1. sudo apt-get install blueman
+2. To control bluetooth - 
+	- 
