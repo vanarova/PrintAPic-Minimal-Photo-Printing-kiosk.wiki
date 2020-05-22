@@ -14,7 +14,8 @@ As shown in above diagram, The starred boxes are part of PrintAPic software cons
 
 # Demo Videos
 [![Watch the video](https://img.youtube.com/vi/3HFFzt7I3hc/0.jpg)](https://youtu.be/3HFFzt7I3hc)
-![Watch the video](https://www.youtube.com/watch?v=3HFFzt7I3hc)
+[![Watch the video](https://img.youtube.com/vi/UHI_IUCNVVY/0.jpg)](https://youtu.be/UHI_IUCNVVY)
+
 
 ## Configuring Raspberry PI as a router
 
