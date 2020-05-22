@@ -12,9 +12,9 @@ As shown in above diagram, The starred boxes are part of PrintAPic software cons
 
 ![](https://github.com/vanarova/PrintAPic-Minimal-Photo-Printing-kiosk/blob/master/Documentation/12.jpg)
 
-# Demo Videos
+## Demo Video
 [![Watch the video](https://img.youtube.com/vi/3HFFzt7I3hc/0.jpg)](https://youtu.be/3HFFzt7I3hc)
-[![Watch the video](https://img.youtube.com/vi/UHI_IUCNVVY/0.jpg)](https://youtu.be/UHI_IUCNVVY)
+
 
 
 ## Configuring Raspberry PI as a router
@@ -54,3 +54,6 @@ Note: In above lines, dhcp range is complete range of your intranet IP, see the 
 Note: for redirection all ips write address=/#/10.3.141.61, here change IP to your PC IP.
 
 After performing above steps, Raspberry will route all traffic to your computer, if there is a IIS website hosted on your PC, you will be able to browse website, from any system/device which is connected with router. To test it, just connect your mobile with router and try to browse website.
+
+## Demo
+[![Watch the video](https://img.youtube.com/vi/UHI_IUCNVVY/0.jpg)](https://youtu.be/UHI_IUCNVVY)
