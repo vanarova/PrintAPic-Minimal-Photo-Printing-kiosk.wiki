@@ -13,7 +13,7 @@ As shown in above diagram, The starred boxes are part of PrintAPic software cons
 ![](https://github.com/vanarova/PrintAPic-Minimal-Photo-Printing-kiosk/blob/master/Documentation/12.jpg)
 
 # Demo Videos
-[![Watch the video](https://img.youtube.com/vi/3HFFzt7I3hc/maxresdefault.jpg)](https://youtu.be/3HFFzt7I3hc)
+[![Watch the video](https://img.youtube.com/vi/3HFFzt7I3hc/0.jpg)](https://youtu.be/3HFFzt7I3hc)
 ![Watch the video](https://www.youtube.com/watch?v=3HFFzt7I3hc)
 
 ## Configuring Raspberry PI as a router
